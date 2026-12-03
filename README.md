@@ -2,6 +2,10 @@
 
 **Clearer rental utility statements for Switzerland.**
 
+![Fictional amounts · not a customer statement or legal assessment](assets/workflow-mockup.svg)
+
+*Illustrative mockup with fictional data. It shows the workflow, not a screenshot of the product.*
+
 [Visit Kostenklar](https://www.kostenklar.ch/) · [See how it works](https://www.kostenklar.ch/wie-es-funktioniert)
 
 ## The problem
